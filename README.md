@@ -67,3 +67,20 @@ Risultato globale a terminale: **Stazione con maggiore percentuale di giorni sen
 ## Estensione facoltativa
 
 Individuare per ciascuna stazione la data della precipitazione giornaliera massima (in caso di parità, la prima data in ordine cronologico). Se non ha piovuto, segnalarlo.
+
+## Interfaccia concordata
+
+Lo studente A sviluppa il modulo `main.py` nel branch `interface`, mentre lo studente B sviluppa il modulo `analysis.py` nel branch `computation`.
+
+I dati vengono rappresentati mediante una lista di dizionari contenenti i campi `date`, `station` e `rainfall`. Il campo `rainfall` viene convertito in float.
+
+Le funzioni concordate sono:
+
+- `calcola_statistiche(dati)`: riceve una lista di misurazioni già filtrate per data e restituisce una lista di dizionari contenenti i campi `station`, `total_rainfall`, `rainy_days_pct` e `mean_rainfall_rainy_days`.
+- `stazione_meno_piovosa(statistiche)`: riceve la lista delle statistiche e restituisce l'identificativo della stazione con la maggiore percentuale di giorni senza precipitazioni. In caso di parità viene scelta la stazione alfabeticamente precedente. Se la lista è vuota restituisce None.
+
+Il modulo `main.py` gestisce la lettura, la selezione dei dati, la visualizzazione e il salvataggio dei risultati.
+
+Il modulo `analysis.py` gestisce esclusivamente le elaborazioni statistiche, senza interagire con l'utente e senza leggere o scrivere file.
+
+I risultati vengono formattati con due cifre decimali esclusivamente in fase di output.
