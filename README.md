@@ -8,12 +8,12 @@ Ciascuna riga contiene le seguenti informazioni:
 
 | Campo | Descrizione |
 |---|---|
-| `date` | Data (`YYYY-MM-DD`) |
-| `station` | Identificativo della stazione |
-| `temperature` | Temperatura (°C), una cifra decimale |
-| `humidity` | Umidità relativa (%), intero |
-| `pm10` | Concentrazione di PM10 (µg/m³), intero |
-| `rainfall` | Precipitazioni giornaliere (mm), una cifra decimale |
+| `date` | Data (`YYYY-MM-DD`) | "2026-11-01"
+| `station` | Identificativo della stazione | "S01"
+| `temperature` | Temperatura (°C), una cifra decimale |12.3
+| `humidity` | Umidità relativa (%), intero | 80
+| `pm10` | Concentrazione di PM10 (µg/m³), intero | 25
+| `rainfall` | Precipitazioni giornaliere (mm), una cifra decimale | 3.0
 
 Per ogni coppia stazione-data è presente una sola misurazione. Non vi sono dati mancanti. Nella cartella `data` sono disponibili tre file di test, con rispettivamente 15, 300 e 36.500 misurazioni (intestazione esclusa).
 
